@@ -36,11 +36,10 @@ $sql = 'UPDATE media SET license_id = ? WHERE id = ?';
 $sth = $dbh->prepare($sql);
 try {
     $dbh->begin_work;
-    my $id;
-    for $id (@public_domain_ids) {
+    foreach my $id (@public_domain_ids) {
         $sth->execute( $second_id_to_change, $id );
     }
-    for $id (@attribution_ids) {
+    foreach my $id (@attribution_ids) {
         $sth->execute( $first_id_to_change, $id );
     }
     $dbh->commit;
