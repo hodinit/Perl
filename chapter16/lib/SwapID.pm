@@ -10,7 +10,7 @@ use Carp 'croak';
 use Exporter::NoWork;
 
 sub swap_id {
-    my $dbh = db_handle(shift);
+    my ($dbh) = @_;
     my $sql = <<'SQL';
 SELECT media.id, media.license_id
 FROM media
