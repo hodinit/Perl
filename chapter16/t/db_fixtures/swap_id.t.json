@@ -1,46 +1,46 @@
 [
    {
-      "statement" : "SELECT media.id, media.license_id FROM media JOIN licenses ON media.license_id = licenses.id WHERE licenses.name = ?",
+      "col_names" : [
+         "id",
+         "license_id"
+      ],
       "bound_params" : [
          "Public Domain"
       ],
       "results" : [
          [
-            1,
-            1
-         ],
-         [
-            2,
+            3,
             1
          ]
       ],
-      "col_names" : [
-         "id",
-         "license_id"
-      ]
+      "statement" : "SELECT media.id, media.license_id FROM media JOIN licenses ON media.license_id = licenses.id WHERE licenses.name = ?"
    },
    {
-      "statement" : "SELECT media.id, media.license_id FROM media JOIN licenses ON media.license_id = licenses.id WHERE licenses.name = ?",
       "col_names" : [
          "id",
          "license_id"
-      ],
-      "results" : [
-         [
-            3,
-            2
-         ]
       ],
       "bound_params" : [
          "Attribution CC BY"
-      ]
+      ],
+      "results" : [
+         [
+            1,
+            2
+         ],
+         [
+            2,
+            2
+         ]
+      ],
+      "statement" : "SELECT media.id, media.license_id FROM media JOIN licenses ON media.license_id = licenses.id WHERE licenses.name = ?"
    },
    {
+      "statement" : "BEGIN WORK",
       "col_names" : null,
       "results" : [
          []
-      ],
-      "statement" : "BEGIN WORK"
+      ]
    },
    {
       "results" : [
@@ -49,38 +49,38 @@
          ],
          []
       ],
-      "col_names" : null,
       "bound_params" : [
          2,
+         3
+      ],
+      "col_names" : null,
+      "statement" : "UPDATE media SET license_id = ? WHERE id = ?"
+   },
+   {
+      "bound_params" : [
+         1,
          1
+      ],
+      "col_names" : null,
+      "results" : [
+         [
+            "rows"
+         ],
+         []
       ],
       "statement" : "UPDATE media SET license_id = ? WHERE id = ?"
    },
    {
-      "statement" : "UPDATE media SET license_id = ? WHERE id = ?",
-      "col_names" : null,
-      "results" : [
-         [
-            "rows"
-         ],
-         []
-      ],
-      "bound_params" : [
-         2,
-         2
-      ]
-   },
-   {
-      "results" : [
-         [
-            "rows"
-         ],
-         []
-      ],
-      "col_names" : null,
       "bound_params" : [
          1,
-         3
+         2
+      ],
+      "col_names" : null,
+      "results" : [
+         [
+            "rows"
+         ],
+         []
       ],
       "statement" : "UPDATE media SET license_id = ? WHERE id = ?"
    },

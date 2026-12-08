@@ -5,5 +5,4 @@ use SwapID 'swap_id';
 use Data::Dumper;
 use MyDatabase 'db_handle';
 
-my $dbh = db_handle('rights.db');
-swap_id($dbh);
+swap_id('rights.db');
